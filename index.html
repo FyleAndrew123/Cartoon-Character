@@ -1,0 +1,92 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>TESTING</title>
+  <style>
+    body {
+      margin: 0;
+      background: linear-gradient(to bottom, #356d38, #b0f1b0);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: Arial, sans-serif;
+    }
+    canvas {
+      box-shadow: 0 0 20px rgba(0,0,0,0.3);
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="iceBear" width="200" height="250"></canvas>
+
+  <script>
+    var c = document.getElementById("iceBear");
+    var ctx = c.getContext("2d");
+
+    // Body
+    ctx.fillStyle = "#FFFFFF";
+    ctx.beginPath();
+    ctx.ellipse(100, 140, 60, 80, 0, 0, 2 * Math.PI);
+    ctx.fill();
+
+    // Head 
+    ctx.beginPath();
+    ctx.ellipse(100, 70, 50, 45, 0, 0, 2 * Math.PI);
+    ctx.fill();
+
+    // Ears 
+    ctx.beginPath();
+    ctx.arc(65, 35, 12, 0, 2 * Math.PI);
+    ctx.arc(135, 35, 12, 0, 2 * Math.PI);
+    ctx.fill();
+
+    // Eyes 
+    ctx.fillStyle = "#000000";
+    ctx.beginPath();
+    ctx.arc(85, 65, 4, 0, 2 * Math.PI);
+    ctx.arc(115, 65, 4, 0, 2 * Math.PI);
+    ctx.fill();
+
+    // Nose 
+    ctx.beginPath();
+    ctx.arc(100, 85, 6, 0, 2 * Math.PI);
+    ctx.fill();
+
+    // Mouth 
+    ctx.beginPath();
+    ctx.moveTo(95, 95);
+    ctx.lineTo(105, 95);
+    ctx.stroke();
+
+    // Hands
+    ctx.fillStyle = "#FFFFFF";
+    ctx.beginPath();
+    ctx.arc(40, 140, 15, 0, 2 * Math.PI); // left hand
+    ctx.arc(160, 140, 15, 0, 2 * Math.PI); // right hand
+    ctx.fill();
+
+    // Feet
+    ctx.beginPath();
+    ctx.ellipse(70, 210, 20, 12, 0, 0, 2 * Math.PI); // left foot
+    ctx.ellipse(130, 210, 20, 12, 0, 0, 2 * Math.PI); // right foot
+    ctx.fill();
+
+    // Paw details (toes)
+    ctx.fillStyle = "#000000";
+    // Left foot toes
+    ctx.beginPath();
+    ctx.arc(60, 210, 3, 0, 2 * Math.PI);
+    ctx.arc(70, 215, 3, 0, 2 * Math.PI);
+    ctx.arc(80, 210, 3, 0, 2 * Math.PI);
+    ctx.fill();
+    // Right foot toes
+    ctx.beginPath();
+    ctx.arc(120, 210, 3, 0, 2 * Math.PI);
+    ctx.arc(130, 215, 3, 0, 2 * Math.PI);
+    ctx.arc(140, 210, 3, 0, 2 * Math.PI);
+    ctx.fill();
+  </script>
+</body>
+</html>
